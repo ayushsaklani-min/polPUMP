@@ -66,7 +66,7 @@ export default function PremiumNavbar() {
               <span className="font-medium">Explore</span>
             </Link>
             <Link
-              href="/livestreams"
+              href="/live"
               className="flex items-center gap-2 text-[#E3E4E8] hover:text-white transition-colors duration-300"
             >
               <Video className="w-4 h-4" />

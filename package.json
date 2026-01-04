@@ -11,7 +11,9 @@
     "dev:indexer": "node server/indexer.js",
     "dev:api": "node server/api/index.js",
     "dev:stream": "cd streaming && npm run dev",
-    "dev:all": "concurrently \"npm run dev\" \"npm run dev:api\" \"npm run dev:indexer\" \"npm run dev:stream\"",
+    "dev:webrtc": "node server/webrtc-signaling.js",
+    "dev:all": "concurrently \"npm run dev\" \"npm run dev:api\" \"npm run dev:indexer\" \"npm run dev:webrtc\"",
+    "start:webrtc": "node scripts/start-webrtc.js",
     "test:contracts": "hardhat test",
     "compile:contracts": "hardhat compile"
   },
@@ -36,10 +38,14 @@
     "react": "^18.3.0",
     "react-dom": "^18.3.0",
     "recharts": "^3.5.0",
+    "simple-peer": "^9.11.1",
+    "socket.io": "^4.7.5",
+    "socket.io-client": "^4.7.5",
     "sqlite": "^5.1.1",
     "sqlite3": "^5.1.7",
     "tailwind-merge": "^3.3.1",
-    "wagmi": "^2.0.0"
+    "wagmi": "^2.0.0",
+    "ws": "^8.18.0"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-chai-matchers": "^2.1.0",
@@ -53,6 +59,8 @@
     "@types/pg": "^8.10.9",
     "@types/react": "^18.3.0",
     "@types/react-dom": "^18.3.0",
+    "@types/simple-peer": "^9.11.8",
+    "@types/ws": "^8.5.10",
     "autoprefixer": "^10.4.0",
     "chai": "^4.5.0",
     "dotenv": "^17.2.3",
